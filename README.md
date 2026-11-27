@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue.svg" alt="License: AGPL-3.0"></a>
   <a href="#安装"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4.svg" alt="Platform: Windows 10/11 x64"></a>
   <img src="https://img.shields.io/badge/version-0.1.2-informational.svg" alt="Version">
 </p>
@@ -17,7 +16,7 @@
 
 想找一块顺手的小键盘，挑了半天没下手——也不想为了几个按键重新适应一套硬件和软件。RefKey 把那些动作收进一块贴在屏幕上的面板：**每个快捷键，印在它自己的键帽上**。
 
-底层用的是开源的 [kanata](https://github.com/jtroo/kanata) 输入引擎，但它对你完全不可见：不写 kbd 配置、不用单独安装、不用手动起进程——安装包里已经带好。
+底层用的是 [kanata](https://github.com/jtroo/kanata) 输入引擎，但它对你完全不可见：不写 kbd 配置、不用单独安装、不用手动起进程——安装包里已经带好。
 
 - **Windows 10 / 11 x64**
 - Tauri 2 + React 19 + TypeScript + Rust
@@ -111,7 +110,7 @@ cd src-tauri && cargo test   # 引擎侧测试
 code\tools\make-installer.cmd
 ```
 
-产出 `dist\RefKey_0.1.2_pre_4_x64-setup.exe`。完整流程与踩过的坑见私有源码仓库中的 `code/app/README.md`。
+产出 `dist\RefKey_0.1.2_pre_5_x64-setup.exe`。完整流程与踩过的坑见私有源码仓库中的 `code/app/README.md`。
 
 > 少了 `code/vendor/` 下的二进制，`npm run tauri dev` 会起不来引擎，打安装包也会失败——
 > `fetch-vendor.ps1` 就是干这个的，它带 SHA256 校验。
@@ -131,26 +130,10 @@ code\tools\make-installer.cmd
 | 想了解                                 | 看                                   |
 | -------------------------------------- | ------------------------------------ |
 | 前端怎么开发、安装包怎么打、踩过哪些坑 | 私有源码仓库 `code/app/README.md`    |
-| 第三方组件与许可                       | 私有源码仓库 `THIRD-PARTY.md`        |
-| 怎么参与、提交前要跑什么               | 私有源码仓库 `CONTRIBUTING.md`       |
 
 > 需求清单、设计稿、逐版本改动记录与踩坑笔记属于开发者的内部过程文档，不随本仓库分发。
 
-## 参与贡献
-
-Issue 和 PR 都欢迎，相关约定见私有源码仓库的 `CONTRIBUTING.md`。
-安全问题请私下报告，不要开公开 Issue；报告方式见私有源码仓库的 `SECURITY.md`。
-
-## 许可
-
-RefKey 以 **GNU Affero General Public License v3.0** 发布，全文见 [`LICENSE`](LICENSE)。
-
-简单说：你可以自由使用、修改、分发；但分发修改版（或把它作为网络服务提供）时必须同样以 AGPL-3.0 开源，
-并保留版权声明。分发二进制时还需一并提供对应源码。
-
-随包分发的第三方组件（kanata：LGPL-3.0；ViGEmBus：BSD-3-Clause）保留各自许可，清单与义务说明见私有源码仓库的 `THIRD-PARTY.md`。
-
 ## 声明
 
-RefKey 是个人开源项目，与 Adobe、CELSYS、Autodesk、Maxon、Rhino、Microsoft、Sony、Nintendo 等公司无任何隶属或背书关系。
+RefKey 是个人项目，与 Adobe、CELSYS、Autodesk、Maxon、Rhino、Microsoft、Sony、Nintendo 等公司无任何隶属或背书关系。
 文中出现的软件名与商标仅用于说明兼容性，归各自所有者所有。
