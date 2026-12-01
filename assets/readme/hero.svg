@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">RefKey — 把普通键盘变成画师的左手快捷键面板</title>
+  <desc id="heroDesc">RefKey 标题区。左侧是品牌蓝圆角键面与白色键帽轮廓标记，右侧是一张悬浮的键位表面板示意，键帽上标着 TAB、Q、W、E、R 等键名。</desc>
+
+  <!-- 品牌标记内联自 assets/brand/ios/refkey-mark-ios.svg，按 104/128 缩放，几何与 lockup-h-ios.svg 一致。 -->
+  <defs>
+    <linearGradient id="heroBlue" x1=".15" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#5AB0FF"/>
+      <stop offset="1" stop-color="#0A84FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="#F7F9FC"/>
+
+  <g id="brand-lockup" transform="translate(64 92)">
+    <rect width="104" height="104" rx="27.625" fill="url(#heroBlue)"/>
+    <rect x=".609" y=".609" width="102.781" height="102.781" rx="27.016" fill="none"
+          stroke="#FFFFFF" stroke-opacity=".22" stroke-width="1.219"/>
+    <path d="M28.44 75.16V43.47a9.75 9.75 0 0 1 9.75-9.75h27.62a9.75 9.75 0 0 1 9.75 9.75v31.69"
+          fill="none" stroke="#FFFFFF" stroke-opacity=".96" stroke-width="9.75"
+          stroke-linecap="butt" stroke-linejoin="round"/>
+  </g>
+
+  <g id="title-block" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="196" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="19" letter-spacing="2.4" fill="#66768C">WINDOWS 10 / 11  ·  本地运行</text>
+    <text x="194" y="170" font-size="84" font-weight="600" letter-spacing="-1.8" fill="#0B1B2B">RefKey</text>
+    <text x="196" y="222" font-size="30" font-weight="600" fill="#0B1B2B">把普通键盘变成画师的左手快捷键面板</text>
+    <text x="196" y="266" font-size="22" fill="#5B6878">每个快捷键，都印在它自己的键帽上。</text>
+  </g>
+
+  <g id="panel-proof">
+    <rect x="792" y="76" width="352" height="208" rx="18" fill="#E4EDFB"/>
+    <rect x="780" y="64" width="352" height="208" rx="18" fill="#FFFFFF" stroke="#DCE6F2" stroke-width="1.5"/>
+    <text x="804" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="18" font-weight="600" fill="#41536A">场景 · Clip Studio Paint</text>
+    <circle cx="1112" cy="90" r="4" fill="#0A84FF"/>
+    <path d="M804 112H1108" stroke="#EEF2F7" stroke-width="1.5"/>
+
+    <g id="keycap-row-1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" text-anchor="middle">
+      <rect x="804" y="124" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="830" y="145" fill="#25374B">TAB</text>
+      <rect x="866" y="124" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="892" y="145" fill="#25374B">Q</text>
+      <rect x="928" y="124" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="954" y="145" fill="#25374B">W</text>
+      <rect x="990" y="124" width="52" height="32" rx="7" fill="#0A84FF"/>
+      <text x="1016" y="145" fill="#FFFFFF">E</text>
+      <circle cx="1036" cy="128" r="3" fill="#0A84FF"/>
+      <rect x="1052" y="124" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="1078" y="145" fill="#25374B">R</text>
+    </g>
+
+    <g id="keycap-row-2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" text-anchor="middle">
+      <rect x="804" y="164" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="830" y="185" fill="#25374B">CAPS</text>
+      <rect x="866" y="164" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="892" y="185" fill="#25374B">A</text>
+      <rect x="928" y="164" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="954" y="185" fill="#25374B">S</text>
+      <rect x="990" y="164" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="1016" y="185" fill="#25374B">D</text>
+      <rect x="1052" y="164" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="1078" y="185" fill="#25374B">F</text>
+    </g>
+
+    <g id="keycap-row-3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" text-anchor="middle">
+      <rect x="804" y="204" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="830" y="225" fill="#25374B">LSFT</text>
+      <rect x="866" y="204" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="892" y="225" fill="#25374B">Z</text>
+      <rect x="928" y="204" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="954" y="225" fill="#25374B">X</text>
+      <rect x="990" y="204" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="1016" y="225" fill="#25374B">C</text>
+      <rect x="1052" y="204" width="52" height="32" rx="7" fill="#EDF1F6"/>
+      <text x="1078" y="225" fill="#25374B">V</text>
+    </g>
+
+    <text x="804" y="260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="17" fill="#8A97A8">单击 / 双击 / 长按 / 组合键</text>
+  </g>
+
+  <text x="780" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="20" fill="#41536A">一颗键帽 · 四种动作</text>
+</svg>

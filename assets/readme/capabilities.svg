@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="448" viewBox="0 0 1200 448" role="img" aria-labelledby="capTitle capDesc">
+  <title id="capTitle">RefKey 能力总览</title>
+  <desc id="capDesc">六张能力卡片：键位表面板、场景自动切换、一键四种动作、键位导入、手柄支持与输入法切换。</desc>
+
+  <rect width="1200" height="448" rx="28" fill="#F7F9FC"/>
+  <text x="64" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="36" font-weight="600" fill="#0B1B2B">一张面板，能做什么</text>
+
+  <g transform="translate(64 108)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round">
+      <rect x="7" y="9" width="18" height="12" rx="4"/>
+      <path d="M11 26h10"/>
+    </g>
+    <text x="68" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="24" font-weight="600" fill="#0B1B2B">键位表面板</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">键位表浮在屏幕上</text>
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">键帽直接印着动作</text>
+  </g>
+
+  <g transform="translate(432 108)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linejoin="round">
+      <rect x="5" y="5" width="16" height="14" rx="3"/>
+      <rect x="11" y="12" width="16" height="14" rx="3" fill="#FFFFFF"/>
+    </g>
+    <text x="68" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="24" font-weight="600" fill="#0B1B2B">场景自动切换</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">按进程名自动换键位</text>
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">Fn 子层级 + 组合键</text>
+  </g>
+
+  <g transform="translate(800 108)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round">
+      <path d="M16 5v8M16 13c0 7-8 5-8 14M16 13c0 7 8 5 8 14"/>
+    </g>
+    <circle cx="32" cy="51" r="2" fill="#0A84FF"/>
+    <circle cx="48" cy="51" r="2" fill="#0A84FF"/>
+    <text x="68" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="24" font-weight="600" fill="#0B1B2B">一键四种动作</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">单击 / 双击 / 长按</text>
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">组合键各触发一个动作</text>
+  </g>
+
+  <g transform="translate(64 272)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 5v13M10 13l6 6 6-6M7 27h18"/>
+    </g>
+    <text x="68" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="24" font-weight="600" fill="#0B1B2B">键位导入</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">CSP / 优动漫 / AE / PS</text>
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">读本机配置，否则用默认</text>
+  </g>
+
+  <g transform="translate(432 272)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round">
+      <rect x="3" y="11" width="26" height="12" rx="6"/>
+      <path d="M6 14v6M3 17h6"/>
+      <circle cx="15" cy="17" r="1.5" fill="#0A84FF"/>
+      <circle cx="23" cy="17" r="1.5" fill="#0A84FF"/>
+    </g>
+    <text x="68" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="24" font-weight="600" fill="#0B1B2B">手柄也能用</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">Xbox / PS / Switch</text>
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">连上手柄自动换键位图</text>
+  </g>
+
+  <g transform="translate(800 272)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 12h18l-4-4M25 12l-4 4M25 21H7l4-4M7 21l4 4"/>
+    </g>
+    <text x="68" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="24" font-weight="600" fill="#0B1B2B">输入法不打架</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">在程序内自动切英文</text>
+    <text x="24" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+          font-size="19" fill="#5B6878">按打字键随时切回中文</text>
+  </g>
+</svg>
