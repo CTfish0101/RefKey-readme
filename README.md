@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#安装"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4.svg" alt="Platform: Windows 10/11 x64"></a>
-  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.1.3-informational.svg" alt="Version"></a>
+  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.1.4-informational.svg" alt="Version"></a>
 </p>
 
 <p align="center">
