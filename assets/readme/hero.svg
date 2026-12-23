@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="heroTitle heroDesc">
   <title id="heroTitle">RefKey — 把普通键盘变成画师的左手快捷键面板</title>
-  <desc id="heroDesc">RefKey 标题区。左侧是品牌蓝圆角键面与白色键帽轮廓标记，右侧是一张悬浮的键位表面板示意，键帽上标着 TAB、Q、W、E、R 等键名。</desc>
+  <desc id="heroDesc">RefKey 标题区。左侧是品牌蓝圆角键面与白色键帽轮廓标记，右侧是一张可视化键位映射面板示意，键帽上标着 TAB、Q、W、E、R 等键名。</desc>
 
   <!-- 品牌标记内联自 assets/brand/ios/refkey-mark-ios.svg，按 104/128 缩放，几何与 lockup-h-ios.svg 一致。 -->
   <defs>
