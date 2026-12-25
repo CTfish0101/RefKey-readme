@@ -8,6 +8,10 @@
 </p>
 
 <p align="center">
+  <strong>简体中文</strong> | <a href="./README.en.md">English</a>
+</p>
+
+<p align="center">
   <a href="assets/screenshots/main.png"><img src="assets/screenshots/main.png" alt="RefKey 主界面：左侧场景与固件列表、中间可视化键位图、右侧当前按键的动作编辑" width="100%"></a>
 </p>
 <p align="center"><sub>点选键位图上的按键即可设置动作，每个快捷键直接印在对应的键帽上；按下打字键随时切回正常输入。</sub></p>
