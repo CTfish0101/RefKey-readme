@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="448" viewBox="0 0 1200 448" role="img" aria-labelledby="capTitle capDesc">
+  <title id="capTitle">RefKey 機能一覧</title>
+  <desc id="capDesc">6 つの主な機能カード：視覚的なキー設定、シーン自動切替、1 キー 4 動作、キー設定インポート、ゲームパッド対応、IME 自動制御。</desc>
+
+  <rect width="1200" height="448" rx="28" fill="#F7F9FC"/>
+  <text x="64" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+        font-size="34" font-weight="600" fill="#0B1B2B">1 枚のパネルでできること</text>
+
+  <g transform="translate(64 108)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round">
+      <rect x="7" y="9" width="18" height="12" rx="4"/>
+      <path d="M11 26h10"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">視覚的なキー設定</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">キートップに動作を直接表示</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">クリックだけで設定、記述不要</text>
+  </g>
+
+  <g transform="translate(432 108)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linejoin="round">
+      <rect x="5" y="5" width="16" height="14" rx="3"/>
+      <rect x="11" y="12" width="16" height="14" rx="3" fill="#FFFFFF"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">シーン自動切替</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">アクティブアプリ別に自動切替</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">Fn サブレイヤー + 層同期</text>
+  </g>
+
+  <g transform="translate(800 108)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round">
+      <path d="M16 5v8M16 13c0 7-8 5-8 14M16 13c0 7 8 5 8 14"/>
+    </g>
+    <circle cx="32" cy="51" r="2" fill="#0A84FF"/>
+    <circle cx="48" cy="51" r="2" fill="#0A84FF"/>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">1 キー 4 動作</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">タップ / ダブル / 長押し / 同時押し</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">単押し・押し続け・離し送信対応</text>
+  </g>
+
+  <g transform="translate(64 272)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 5v13M10 13l6 6 6-6M7 27h18"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">キー設定インポート</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">アプリ設定 + QMK / Vial / ZMK</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">ローカル読込・ファーム・OCR対応</text>
+  </g>
+
+  <g transform="translate(432 272)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round">
+      <rect x="3" y="11" width="26" height="12" rx="6"/>
+      <path d="M6 14v6M3 17h6"/>
+      <circle cx="15" cy="17" r="1.5" fill="#0A84FF"/>
+      <circle cx="23" cy="17" r="1.5" fill="#0A84FF"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">ゲームパッド対応</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">Xbox / DualSense / Switch</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">8 方向リング + カスタム振動</text>
+  </g>
+
+  <g transform="translate(800 272)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 12h18l-4-4M25 12l-4 4M25 21H7l4-4M7 21l4 4"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">IME 自動制御</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">シーン中は自動で英数入力に固定</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif"
+          font-size="16" fill="#5B6878">タイピングキーで元の IME へ復帰</text>
+  </g>
+</svg>

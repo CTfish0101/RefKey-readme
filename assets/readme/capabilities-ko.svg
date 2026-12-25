@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="448" viewBox="0 0 1200 448" role="img" aria-labelledby="capTitle capDesc">
+  <title id="capTitle">RefKey 주요 기능</title>
+  <desc id="capDesc">6가지 기능 카드: 시각적 키 매핑, 장면 자동 전환, 키당 4가지 동작, 단축키 가져오기, 게임패드 지원, IME 충돌 방지.</desc>
+
+  <rect width="1200" height="448" rx="28" fill="#F7F9FC"/>
+  <text x="64" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+        font-size="34" font-weight="600" fill="#0B1B2B">패널 하나로 할 수 있는 일</text>
+
+  <g transform="translate(64 108)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round">
+      <rect x="7" y="9" width="18" height="12" rx="4"/>
+      <path d="M11 26h10"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">시각적 키 매핑</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">키캡에 매핑된 동작을 바로 표시</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">클릭으로 설정, 파일 작성 불필요</text>
+  </g>
+
+  <g transform="translate(432 108)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linejoin="round">
+      <rect x="5" y="5" width="16" height="14" rx="3"/>
+      <rect x="11" y="12" width="16" height="14" rx="3" fill="#FFFFFF"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">장면 자동 전환</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">실행 중인 앱에 따라 자동 전환</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">Fn 하위 레이어 + 펌웨어 동기화</text>
+  </g>
+
+  <g transform="translate(800 108)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round">
+      <path d="M16 5v8M16 13c0 7-8 5-8 14M16 13c0 7 8 5 8 14"/>
+    </g>
+    <circle cx="32" cy="51" r="2" fill="#0A84FF"/>
+    <circle cx="48" cy="51" r="2" fill="#0A84FF"/>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">키당 4가지 동작</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">한 번 / 두 번 / 길게 / 조합 키</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">탭 · 유지 · 뗄 때 전송 모두 지원</text>
+  </g>
+
+  <g transform="translate(64 272)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 5v13M10 13l6 6 6-6M7 27h18"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">단축키 가져오기</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">앱 설정 + QMK / Vial / ZMK</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">로컬 스캔 · 펌웨어 · OCR 지원</text>
+  </g>
+
+  <g transform="translate(432 272)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round">
+      <rect x="3" y="11" width="26" height="12" rx="6"/>
+      <path d="M6 14v6M3 17h6"/>
+      <circle cx="15" cy="17" r="1.5" fill="#0A84FF"/>
+      <circle cx="23" cy="17" r="1.5" fill="#0A84FF"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">게임패드 지원</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">Xbox / DualSense / Switch</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">8방향 링 + 맞춤 진동 피드백</text>
+  </g>
+
+  <g transform="translate(800 272)">
+    <rect width="336" height="140" rx="18" fill="#FFFFFF" stroke="#E3EAF3" stroke-width="1.5"/>
+    <rect x="24" y="24" width="32" height="32" rx="8" fill="#EAF3FF"/>
+    <g transform="translate(24 24)" fill="none" stroke="#0A84FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 12h18l-4-4M25 12l-4 4M25 21H7l4-4M7 21l4 4"/>
+    </g>
+    <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="21" font-weight="600" fill="#0B1B2B">IME 충돌 방지</text>
+    <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">장면 활성화 시 영문 입력 자동 고정</text>
+    <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+          font-size="16" fill="#5B6878">입력 키로 기존 한/일 IME 복원</text>
+  </g>
+</svg>
