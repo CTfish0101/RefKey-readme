@@ -20,7 +20,7 @@
 
 No need to buy a dedicated left-hand keypad or learn unfamiliar hardware and drivers. RefKey turns your existing keyboard and gamepad into a left-hand shortcut pad: click keys on a visual keymap to configure them, with every shortcut printed right on its keycap.
 
-Under the hood, remapping is powered by [kanata](https://github.com/jtroo/kanata), bundled directly in the installer—no hand-written `.kbd` files, no separate downloads, and no manual process management.
+Under the hood, remapping is handled directly by RefKey's built-in Rust engine, with no external remapping process, no virtual gamepad driver, and no hand-written config files.
 
 - **Platform**: Windows 10 / 11 x64 (no plans for macOS or Linux)
 - **Tech Stack**: Tauri 2 + React 19 + TypeScript + Rust
@@ -61,15 +61,15 @@ Under the hood, remapping is powered by [kanata](https://github.com/jtroo/kanata
 
 ## How It Works
 
-The Tauri desktop shell handles the visual keymap and settings UI, while the Rust backend compiles your firmware layers and scenes into kanata configs and watches the foreground process. The active app selects the matching scene, keystrokes are remapped by the engine into tap, double-tap, hold, on-release, or chord actions, and the IME state updates in sync. The input engine runs as a separate elevated process configured automatically during installation.
+RefKey bundles the visual configuration UI and its built-in remapping engine in a single application. It automatically switches scenes based on the active foreground window, remaps keyboard and gamepad input into tap, double-tap, hold, on-release, or chord actions, and keeps the IME state in sync.
 
 ## Installation
 
 Download the installer from [Releases](https://github.com/CTfish0101/RefKey-readme/releases) and double-click to install.
 
-- Installs to `%LOCALAPPDATA%\Programs\RefKey` and **requires administrator privileges**: because the input engine runs as a separate elevated process, admin rights are needed to stop `kanata.exe` cleanly during upgrades or uninstallation.
-- Attempts to silently install the **ViGEmBus** virtual gamepad driver during setup (only needed to bridge PS / Switch controllers to XInput; Xbox controllers do not need it). If driver installation fails, RefKey still works normally—you can install it later from the **Gamepad** settings card.
-- Uninstall via Windows **Settings → Apps**, which also stops and removes the engine process.
+- Installs to `%ProgramFiles%\RefKey`. Both installation and runtime require **administrator privileges** so shortcuts work reliably in elevated creative apps and the app exits cleanly during upgrades or uninstallation.
+- No third-party virtual drivers are required or installed. If upgrading from an older version, RefKey includes built-in legacy cleanup and an optional ViGEmBus uninstall entry in Settings.
+- Uninstall via Windows **Settings → Apps**, which exits the app and removes its startup task cleanly.
 
 > Keyboard capture relies on low-level Windows hooks, which some antivirus tools may flag or block. If keys stop responding, add RefKey to your antivirus allowlist.
 
