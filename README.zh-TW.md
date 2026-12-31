@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="#安裝"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4.svg" alt="Platform: Windows 10/11 x64"></a>
-  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.1-informational.svg" alt="Version"></a>
+  <a href="#安裝"><img src="https://img.shields.io/badge/platform-macOS%20Universal-000000.svg" alt="Platform: macOS Universal"></a>
+  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.2-informational.svg" alt="Version"></a>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
 
 底層改鍵由 Rust 自研引擎完成，內建於應用程式中執行，不依賴外部改鍵處理程序或虛擬手把驅動程式，也無需手寫設定檔。
 
-- **支援平台**：Windows 10 / 11 x64（暫無支援 macOS 或 Linux 的計畫）
+- **支援平台**：Windows 10 / 11 x64、macOS（Apple Silicon 與 Intel 通用版）
 - **技術架構**：Tauri 2 + React 19 + TypeScript + Rust
 - **執行方式**：純本機執行，完全離線，不上傳任何資料
 - **功能邊界**：專注於快捷鍵對應與視覺化設定，不提供巨集錄製與滑鼠手勢
@@ -43,7 +44,7 @@
 
 **快捷鍵匯入與文字解析**
 
-- 自動掃描本機已安裝創作軟體的設定檔，無法讀取時回退官方預設鍵位表：**Clip Studio Paint**、**優動漫**、**Photoshop**、**Illustrator**、**InDesign**、**After Effects**、**SAI**
+- 自動掃描本機已安裝創作軟體的設定檔，無法讀取時回退官方預設鍵位表：**Clip Studio Paint**、**優動漫**、**Photoshop**、**Illustrator**、**InDesign**、**After Effects**、**SAI**、**畫世界 Pro**、**Krita**、**Affinity（`.afshort`）**
 - 內建官方預設鍵位表：**Premiere Pro**、**Blender**、**3ds Max**、**Rhino**
 - 圖片形式的快捷鍵表可透過截圖文字辨識（OCR）後直接貼上，由程式自動解析為結構化鍵位
 - 支援匯入 **QMK**（`info.json` + `keymap.c`）、**Vial**（`.vil`）與 **ZMK**（`.keymap` / `.dtsi`）鍵盤韌體設定，附加層可對應匯入為場景子層級
@@ -65,13 +66,20 @@ RefKey 將介面設定與自研按鍵對應引擎整合在同一應用程式中�
 
 ## 安裝
 
-至 [Releases](https://github.com/CTfish0101/RefKey-readme/releases) 下載安裝程式，點兩下執行即可。
+至 [Releases](https://github.com/CTfish0101/RefKey-readme/releases) 下載對應平台的安裝檔即可安裝使用。
+
+**Windows（`RefKey_0.2.2_x64-setup.exe`）**
 
 - 預設安裝至 `%ProgramFiles%\RefKey`，安裝與執行需要**系統管理員權限**，以確保在高權限創作軟體中正常回應按鍵，並在升級或解除安裝時完整結束應用程式。
 - 不依賴也不安裝第三方虛擬驅動程式；若從舊版升級，應用程式內提供舊版殘留清理與 ViGEmBus 選擇性解除安裝入口。
 - 解除安裝請透過 Windows「設定 → 應用程式」，解除安裝程式會同步結束應用程式並清理開機自動啟動項目。
 
 > 鍵盤擷取依賴 Windows 底層掛鉤（Hook），部分防毒軟體可能會誤判攔截；若遇到按鍵無反應，請將 RefKey 加入防毒軟體的白名單（例外清單）。
+
+**macOS（`RefKey_0.2.2_universal.dmg`）**
+
+- 通用版同時支援 Apple Silicon 與 Intel Mac；開啟 `.dmg` 後將 RefKey 拖曳至「應用程式」資料夾即可。
+- 首次啟動請依引導至「系統設定 → 隱私權與安全性」授予**輔助使用**與**輸入監控**權限；若系統提示無法驗證開發者，請在「隱私權與安全性」中點選「強制打開」。
 
 ## 免責聲明
 

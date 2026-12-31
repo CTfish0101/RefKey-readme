@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="#installation"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4.svg" alt="Platform: Windows 10/11 x64"></a>
-  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.1-informational.svg" alt="Version"></a>
+  <a href="#installation"><img src="https://img.shields.io/badge/platform-macOS%20Universal-000000.svg" alt="Platform: macOS Universal"></a>
+  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.2-informational.svg" alt="Version"></a>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@ No need to buy a dedicated left-hand keypad or learn unfamiliar hardware and dri
 
 Under the hood, remapping is handled directly by RefKey's built-in Rust engine, with no external remapping process, no virtual gamepad driver, and no hand-written config files.
 
-- **Platform**: Windows 10 / 11 x64 (no plans for macOS or Linux)
+- **Platform**: Windows 10 / 11 x64, macOS (Apple Silicon & Intel Universal)
 - **Tech Stack**: Tauri 2 + React 19 + TypeScript + Rust
 - **Privacy**: 100% local, completely offline, zero telemetry or uploads
 - **Scope**: Focused on shortcut remapping and visual configuration—no macro recording or mouse gestures
@@ -43,7 +44,7 @@ Under the hood, remapping is handled directly by RefKey's built-in Rust engine, 
 
 **Shortcut Import & Text Parsing**
 
-- Automatically scans local shortcut configs from installed creative apps, falling back to official defaults when unavailable: **Clip Studio Paint**, **UDM (优动漫)**, **Photoshop**, **Illustrator**, **InDesign**, **After Effects**, and **SAI**
+- Automatically scans local shortcut configs from installed creative apps, falling back to official defaults when unavailable: **Clip Studio Paint**, **UDM (优动漫)**, **Photoshop**, **Illustrator**, **InDesign**, **After Effects**, **SAI**, **Huashijie Pro**, **Krita**, and **Affinity (`.afshort`)**
 - Built-in official default tables for **Premiere Pro**, **Blender**, **3ds Max**, and **Rhino**
 - Paste OCR-extracted text from shortcut cheat-sheet images to parse them into structured keybindings automatically
 - Import keyboard firmware configs from **QMK** (`info.json` + `keymap.c`), **Vial** (`.vil`), and **ZMK** (`.keymap` / `.dtsi`), mapping extra layers as scene sub-layers
@@ -65,13 +66,20 @@ RefKey bundles the visual configuration UI and its built-in remapping engine in 
 
 ## Installation
 
-Download the installer from [Releases](https://github.com/CTfish0101/RefKey-readme/releases) and double-click to install.
+Download the installer for your platform from [Releases](https://github.com/CTfish0101/RefKey-readme/releases).
+
+**Windows (`RefKey_0.2.2_x64-setup.exe`)**
 
 - Installs to `%ProgramFiles%\RefKey`. Both installation and runtime require **administrator privileges** so shortcuts work reliably in elevated creative apps and the app exits cleanly during upgrades or uninstallation.
 - No third-party virtual drivers are required or installed. If upgrading from an older version, RefKey includes built-in legacy cleanup and an optional ViGEmBus uninstall entry in Settings.
 - Uninstall via Windows **Settings → Apps**, which exits the app and removes its startup task cleanly.
 
 > Keyboard capture relies on low-level Windows hooks, which some antivirus tools may flag or block. If keys stop responding, add RefKey to your antivirus allowlist.
+
+**macOS (`RefKey_0.2.2_universal.dmg`)**
+
+- Universal build supporting both Apple Silicon and Intel Macs. Open the `.dmg` and drag RefKey into **Applications**.
+- On first launch, grant **Accessibility** and **Input Monitoring** permissions in **System Settings → Privacy & Security**. If macOS blocks the unsigned app, click **Open Anyway** in **Privacy & Security**.
 
 ## Disclaimer
 

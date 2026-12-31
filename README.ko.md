@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="#설치"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4.svg" alt="Platform: Windows 10/11 x64"></a>
-  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.1-informational.svg" alt="Version"></a>
+  <a href="#설치"><img src="https://img.shields.io/badge/platform-macOS%20Universal-000000.svg" alt="Platform: macOS Universal"></a>
+  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.2-informational.svg" alt="Version"></a>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
 
 내부 키 리매핑은 앱에 내장된 자체 개발 Rust 엔진이 직접 처리합니다. 별도의 외부 리매핑 프로세스나 가상 게임패드 드라이버가 필요 없으며 설정 파일을 직접 작성할 필요도 없습니다.
 
-- **지원 플랫폼**: Windows 10 / 11 x64 (macOS 및 Linux 지원 계획 없음)
+- **지원 플랫폼**: Windows 10 / 11 x64, macOS (Apple Silicon 및 Intel 유니버설)
 - **기술 스택**: Tauri 2 + React 19 + TypeScript + Rust
 - **프라이버시**: 100% 로컬 실행, 완전 오프라인 동작, 데이터 수집·업로드 없음
 - **기능 범위**: 단축키 리매핑과 시각적 설정에 집중 (매크로 녹화 및 마우스 제스처 미지원)
@@ -43,7 +44,7 @@
 
 **단축키 가져오기 및 텍스트 파싱**
 
-- PC에 설치된 크리에이티브 앱의 로컬 단축키 설정을 자동 스캔하고, 읽지 못할 경우 공식 기본값으로 폴백: **Clip Studio Paint**, **UDM(优动漫)**, **Photoshop**, **Illustrator**, **InDesign**, **After Effects**, **SAI**
+- PC에 설치된 크리에이티브 앱의 로컬 단축키 설정을 자동 스캔하고, 읽지 못할 경우 공식 기본값으로 폴백: **Clip Studio Paint**, **UDM(优动漫)**, **Photoshop**, **Illustrator**, **InDesign**, **After Effects**, **SAI**, **Huashijie Pro(画世界 Pro)**, **Krita**, **Affinity(`.afshort`)**
 - 공식 기본 단축키 표 기본 내장: **Premiere Pro**, **Blender**, **3ds Max**, **Rhino**
 - 이미지 형태의 단축키 표는 OCR로 추출한 텍스트를 그대로 붙여 넣으면 구조화된 키 매핑으로 자동 변환
 - **QMK**(`info.json` + `keymap.c`), **Vial**(`.vil`), **ZMK**(`.keymap` / `.dtsi`) 키보드 펌웨어 설정 가져오기를 지원하며, 추가 레이어를 장면 하위 레이어로 매핑 가능
@@ -65,13 +66,20 @@ RefKey는 시각적 설정 UI와 자체 개발 키 매핑 엔진을 하나의 �
 
 ## 설치
 
-[Releases](https://github.com/CTfish0101/RefKey-readme/releases)에서 설치 파일을 내려받아 더블 클릭으로 실행하세요.
+[Releases](https://github.com/CTfish0101/RefKey-readme/releases)에서 사용 중인 플랫폼에 맞는 설치 파일을 내려받으세요.
+
+**Windows (`RefKey_0.2.2_x64-setup.exe`)**
 
 - 기본 설치 경로는 `%ProgramFiles%\RefKey`입니다. 관리자 권한으로 실행되는 크리에이티브 앱에서도 키 입력이 정상 동작하고 업데이트·제거 시 앱을 깔끔하게 종료할 수 있도록 설치와 실행 모두 **관리자 권한이 필요**합니다.
 - 서드파티 가상 드라이버에 의존하지 않으며 설치하지도 않습니다. 구버전에서 업그레이드하는 경우 앱 내에 구버전 잔여 파일 정리 및 ViGEmBus 선택적 제거 항목이 제공됩니다.
 - 제거는 Windows **설정 → 앱**에서 진행하면 앱 종료와 자동 실행 작업 정리가 함께 이루어집니다.
 
 > 키보드 입력 감지에 Windows 저수준 훅을 사용하므로 일부 보안 프로그램이 차단할 수 있습니다. 키 입력이 반응하지 않으면 RefKey를 백신 예외(화이트리스트)에 추가해 주세요.
+
+**macOS (`RefKey_0.2.2_universal.dmg`)**
+
+- Apple Silicon과 Intel Mac을 모두 지원하는 유니버설 빌드입니다. `.dmg`를 열어 RefKey를 **응용 프로그램(Applications)** 폴더로 드래그하세요.
+- 처음 실행할 때 **시스템 설정 → 개인정보 보호 및 보안**에서 **손쉬운 사용** 및 **입력 모니터링** 권한을 허용해 주세요. 서명되지 않은 앱 경고가 표시되면 **개인정보 보호 및 보안**에서 **확인 없이 열기**를 선택하면 됩니다.
 
 ## 면책 조항
 

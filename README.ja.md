@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="#インストール"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4.svg" alt="Platform: Windows 10/11 x64"></a>
-  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.1-informational.svg" alt="Version"></a>
+  <a href="#インストール"><img src="https://img.shields.io/badge/platform-macOS%20Universal-000000.svg" alt="Platform: macOS Universal"></a>
+  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.2-informational.svg" alt="Version"></a>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
 
 裏側のキーリマップはアプリ内蔵の自社製 Rust エンジンが直接担います。外部のリマッププロセスや仮想ゲームパッドドライバーは不要で、設定ファイルを手書きする必要もありません。
 
-- **対応環境**：Windows 10 / 11 x64（macOS・Linux 対応の予定はありません）
+- **対応環境**：Windows 10 / 11 x64、macOS（Apple Silicon / Intel ユニバーサル版）
 - **技術構成**：Tauri 2 + React 19 + TypeScript + Rust
 - **プライバシー**：完全ローカル動作・オフライン完結・データ送信やアップロードなし
 - **機能方針**：ショートカットのリマップと視覚的な設定に特化（マクロ録音やマウスジェスチャーは非搭載）
@@ -43,7 +44,7 @@
 
 **ショートカットのインポートとテキスト解析**
 
-- インストール済みの制作アプリからローカル設定を自動スキャンし、見つからない場合は公式デフォルトへフォールバック：**CLIP STUDIO PAINT**、**UDM（优动漫）**、**Photoshop**、**Illustrator**、**InDesign**、**After Effects**、**SAI**
+- インストール済みの制作アプリからローカル設定を自動スキャンし、見つからない場合は公式デフォルトへフォールバック：**CLIP STUDIO PAINT**、**UDM（优动漫）**、**Photoshop**、**Illustrator**、**InDesign**、**After Effects**、**SAI**、**画世界 Pro**、**Krita**、**Affinity（`.afshort`）**
 - 公式デフォルトショートカット表を内蔵：**Premiere Pro**、**Blender**、**3ds Max**、**Rhino**
 - 画像のショートカット一覧を OCR したテキストを貼り付けるだけで、構造化されたキー割り当てへ自動解析
 - **QMK**（`info.json` + `keymap.c`）、**Vial**（`.vil`）、**ZMK**（`.keymap` / `.dtsi`）のファームウェア設定をインポートでき、追加レイヤーをシーンのサブレイヤーとして取り込み可能
@@ -65,13 +66,20 @@ RefKey は設定画面と自社製キーリマップエンジンを 1 つのア�
 
 ## インストール
 
-[Releases](https://github.com/CTfish0101/RefKey-readme/releases) からインストーラーをダウンロードし、ダブルクリックして実行してください。
+[Releases](https://github.com/CTfish0101/RefKey-readme/releases) からお使いのプラットフォーム向けインストーラーをダウンロードしてください。
+
+**Windows（`RefKey_0.2.2_x64-setup.exe`）**
 
 - 既定では `%ProgramFiles%\RefKey` にインストールされます。管理者権限で起動する制作ソフトでも確実にキーを認識し、更新やアンインストール時にアプリを確実に終了するため、インストールおよび実行には**管理者権限が必要**です。
 - サードパーティ製の仮想ドライバーは不要で、インストールも行いません。旧バージョンから移行する場合は、アプリ内に旧版残存ファイルの整理と ViGEmBus の任意アンインストール項目を備えています。
 - アンインストールは Windows の「設定 → アプリ」から行ってください。アプリの終了と自動起動タスクの削除もまとめて実行されます。
 
 > キーボード入力の取得には Windows の低レベルフックを使用しているため、一部のセキュリティソフトに検知・遮断される場合があります。キーが反応しない場合は、RefKey をセキュリティソフトの除外リストに追加してください。
+
+**macOS（`RefKey_0.2.2_universal.dmg`）**
+
+- Apple Silicon と Intel Mac の両方に対応するユニバーサル版です。`.dmg` を開き、RefKey を「アプリケーション」フォルダーへドラッグしてください。
+- 初回起動時は「システム設定 → プライバシーとセキュリティ」で**アクセシビリティ**と**入力監視**の権限を許可してください。未署名アプリとしてブロックされた場合は「プライバシーとセキュリティ」から「このまま開く」を選択してください。
 
 ## 免責事項
 

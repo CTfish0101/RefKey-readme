@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="#安装"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4.svg" alt="Platform: Windows 10/11 x64"></a>
-  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.1-informational.svg" alt="Version"></a>
+  <a href="#安装"><img src="https://img.shields.io/badge/platform-macOS%20Universal-000000.svg" alt="Platform: macOS Universal"></a>
+  <a href="https://github.com/CTfish0101/RefKey-readme/releases"><img src="https://img.shields.io/badge/version-0.2.2-informational.svg" alt="Version"></a>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
 
 底层改键由 Rust 自研引擎完成，内置在应用内运行，不依赖外部改键进程或虚拟手柄驱动，也无需手写配置文件。
 
-- **支持平台**：Windows 10 / 11 x64（暂无适配 macOS 或 Linux 的计划）
+- **支持平台**：Windows 10 / 11 x64、macOS（Apple Silicon 与 Intel 通用版）
 - **技术栈**：Tauri 2 + React 19 + TypeScript + Rust
 - **运行方式**：纯本地运行，不联网，不上传任何数据
 - **功能边界**：聚焦于快捷键映射与可视化配置，不提供宏录制与鼠标手势
@@ -43,7 +44,7 @@
 
 **快捷键导入与文本解析**
 
-- 自动扫描本机已安装的创作软件配置，未能读取时回退官方默认键位表：CSP、优动漫、Photoshop、Illustrator、InDesign、After Effects、SAI
+- 自动扫描本机已安装的创作软件配置，未能读取时回退官方默认键位表：CSP、优动漫、Photoshop、Illustrator、InDesign、After Effects、SAI、画世界 Pro、Krita、Affinity（`.afshort`）
 - 内置官方默认键位表：Premiere Pro、Blender、3ds Max、Rhino
 - 对于图片形式的快捷键表，可通过截图识别文字后直接粘贴，由程序自动解析为结构化键位
 - 支持导入 **QMK**（`info.json` + `keymap.c`）、**Vial**（`.vil`）与 **ZMK**（`.keymap` / `.dtsi`）键盘固件配置，附加层可对应导入为场景子层级
@@ -65,13 +66,20 @@ RefKey 将界面配置与自研按键映射引擎集成在同一应用内。程�
 
 ## 安装
 
-从 [Releases](https://github.com/CTfish0101/RefKey-readme/releases) 下载安装包，双击运行即可。
+从 [Releases](https://github.com/CTfish0101/RefKey-readme/releases) 下载对应平台的安装包即可安装使用。
+
+**Windows（`RefKey_0.2.2_x64-setup.exe`）**
 
 - 默认安装至 `%ProgramFiles%\RefKey`，安装与运行需要管理员权限，以确保在高权限创作软件中正常响应按键，并在升级或卸载时完整退出应用。
 - 不依赖也不安装第三方虚拟驱动；若从旧版升级，应用内提供旧版残留清理与 ViGEmBus 可选卸载入口。
 - 卸载走 Windows「设置 → 应用」，卸载程序会同步退出应用并清理开机自启项。
 
 > 键盘捕获依赖 Windows 底层钩子，部分安全软件会拦截；遇到按键无响应，把 RefKey 加入安全软件白名单。
+
+**macOS（`RefKey_0.2.2_universal.dmg`）**
+
+- 通用版同时支持 Apple Silicon 与 Intel Mac；打开 `.dmg` 后将 RefKey 拖入「应用程序」文件夹即可。
+- 首次启动请按引导在「系统设置 → 隐私与安全性」中授予**辅助功能**与**输入监控**权限；若系统提示来自身份不明开发者，可在「隐私与安全性」中点击「仍要打开」。
 
 ## 声明
 
